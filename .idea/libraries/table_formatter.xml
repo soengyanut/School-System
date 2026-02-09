@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="table-formatter">
+    <CLASSES>
+      <root url="file://$PROJECT_DIR$/../../table-formatter" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+    <jarDirectory url="file://$PROJECT_DIR$/../../table-formatter" recursive="false" />
+  </library>
+</component>
